@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.1"><Document>
+<Style id="mystyle">
+<LineStyle><color>ff00ffff</color><width>2</width></LineStyle>
+<PolyStyle><color>80ffffff</color></PolyStyle>
+</Style>
+<Placemark><name>W1</name><description>Time=2026-11-16 12:47:54;kati kusini beacon2</description><Point><coordinates>38.38844667,-6.188545,243.15</coordinates></Point></Placemark>
+<Placemark><name>W2</name><description>Time=2026-11-16 12:49:37;beacon ya 3 kusini kuelekea mashariki</description><Point><coordinates>38.38765,-6.18895,247.25</coordinates></Point></Placemark>
+<Placemark><name>W3</name><description>Time=2026-11-16 12:51:10;beacon ya 4 mashariki corner</description><Point><coordinates>38.38706333,-6.189155,252.85</coordinates></Point></Placemark>
+<Placemark><name>W4</name><description>Time=2026-11-16 12:51:49;nondo ya kati mashariki</description><Point><coordinates>38.38707333,-6.18939833,254.25</coordinates></Point></Placemark>
+<Placemark><name>W5</name><description>Time=2026-11-16 12:52:19;bango la umiliki</description><Point><coordinates>38.38713,-6.18959667,260.25</coordinates></Point></Placemark>
+<Placemark><name>W6</name><description>Time=2026-11-16 12:54:01;korna ya juu kaskazini beacon 6</description><Point><coordinates>38.38713,-6.19071167,265.55</coordinates></Point></Placemark>
+<Placemark><name>W7</name><description>Time=2026-11-16 12:57:01;bwacon ya 8 kaskazin</description><Point><coordinates>38.38816167,-6.19003833,253.05</coordinates></Point></Placemark>
+<Placemark><name>W8</name><description>Time=2026-11-16 12:58:31;ya nane kaskazin chin</description><Point><coordinates>38.38884667,-6.18977667,243.95</coordinates></Point></Placemark>
+<Placemark><name>W9</name><description>Time=2026-11-16 12:59:51;beacon ya 9 kaskazin chin </description><Point><coordinates>38.38910333,-6.18971167,237.75</coordinates></Point></Placemark>
+<Placemark><name>W10</name><description>Time=2026-11-16 13:00:56;beacon ya 10 kusin chin</description><Point><coordinates>38.38894,-6.189255,241.15</coordinates></Point></Placemark>
+<Placemark><name>W11</name><description>Time=2026-11-16 13:01:55;kusini chin ya pili mwishon</description><Point><coordinates>38.3888,-6.188885,240.95</coordinates></Point></Placemark>
+<Placemark><name>W12</name><description>Time=2026-11-16 13:03:48;endpoint </description><Point><coordinates>38.38868,-6.188525,241.85</coordinates></Point></Placemark>
+<Placemark><name>peani site survey_16Nov2026 Tracklog 1</name><description>Time=2026-11-16 12:47:27</description><styleUrl>#mystyle</styleUrl>
+<Polygon>
+<outerBoundaryIs>
+<LinearRing>
+<coordinates>
+38.38867667,-6.18855667,238.45
+38.38845,-6.188545,242.95
+38.38824333,-6.18864333,242.95
+38.38805667,-6.18878,245.35
+38.38784833,-6.18887333,247.35
+38.38764,-6.18896167,247.55
+38.38741167,-6.18901833,251.15
+38.38717667,-6.189025,252.45
+38.38702333,-6.18920667,253.55
+38.38709333,-6.18942667,255.75
+38.38711667,-6.18965333,261.55
+38.38714667,-6.18989,263.55
+38.38715833,-6.19011833,264.65
+38.38716,-6.19035667,266.05
+38.38715,-6.19058833,266.65
+38.38734667,-6.19070667,265.15
+38.38749,-6.19052167,262.75
+38.38762333,-6.19033833,260.65
+38.38781833,-6.19022,259.25
+38.38801167,-6.19010167,255.55
+38.38821833,-6.190005,252.85
+38.38843,-6.1899,252.75
+38.38862667,-6.189785,246.65
+38.38885167,-6.18971333,242.85
+38.38902667,-6.18956667,239.05
+38.38900833,-6.18933667,239.45
+38.38888333,-6.18914667,238.15
+38.38882,-6.18892833,239.95
+38.38879,-6.18869833,240.45
+38.38867667,-6.18855667,238.45
+</coordinates>
+</LinearRing>
+</outerBoundaryIs>
+</Polygon>
+</Placemark>
+</Document></kml>
